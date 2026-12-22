@@ -93,9 +93,9 @@ export function OverviewTab() {
             {TRIP_INFO.datesBadge}
           </span>
 
-          <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#234E3B]/95 text-white border border-white/20 text-xs sm:text-sm font-medium whitespace-nowrap">
-            <CheckCircle2 className="w-4 h-4 text-[#A9DFBF]" aria-hidden="true" />
-            {TRIP_INFO.costBadge}
+          <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#234E3B]/95 text-white border border-white/20 text-xs sm:text-sm font-medium sm:whitespace-nowrap max-w-full">
+            <CheckCircle2 className="w-4 h-4 text-[#A9DFBF] shrink-0" aria-hidden="true" />
+            <span>{TRIP_INFO.costBadge}</span>
           </span>
         </div>
 

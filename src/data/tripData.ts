@@ -97,7 +97,7 @@ export const TRIP_INFO = {
   title: 'Into the Wild',
   subtitle: 'Gita in montagna · Classe B.Est III (IAL Toscana)',
   datesBadge: '25–26 Marzo 2027',
-  costBadge: 'Costi coperti da IAL Toscana',
+  costBadge: 'Rifugio e attività coperti da IAL Toscana',
   destination: 'Rifugio Del Freo — Foce di Mosceta, Alpi Apuane (1.180 m s.l.m.)',
   carpoolingNote:
     "Da Levigliani ci sposteremo in auto fino all'ingresso dell'Antro del Corchia / attacco del sentiero. È fondamentale accordarsi per muovere meno auto possibile (carpooling).",
@@ -398,7 +398,7 @@ export const REFUGE_RULES: RefugeRule[] = [
     id: 'prese',
     title: 'Prese & Telefoni',
     description:
-      'Ci sono prese elettriche per ricaricare i cellulari, ma la rete prende poco e male.',
+      'Ci sono prese elettriche per ricaricare i cellulari. La rete telefonica è presente solo in alcuni punti specifici; per il resto prende male.',
     icon: 'signal',
   },
   {
